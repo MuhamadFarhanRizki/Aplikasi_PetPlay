@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background dengan imglogo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@android:color/transparent">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/background1" />
+    </LinearLayout>
+
+    <!-- Konten utama form -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Form Booking Grooming"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"
+                android:textColor="#DE8921" />
+
+            <EditText
+                android:id="@+id/editNamaHewan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nama Hewan"
+                android:backgroundTint="#DE8921"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/editJenisHewan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Jenis Hewan"
+                android:backgroundTint="#DE8921"
+                android:padding="12dp"
+                android:layout_marginTop="12dp" />
+
+            <EditText
+                android:id="@+id/editUsiaHewan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Usia Hewan"
+                android:backgroundTint="#DE8921"
+                android:padding="12dp"
+                android:layout_marginTop="12dp" />
+
+            <EditText
+                android:id="@+id/editLokasiGrooming"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tempat Grooming"
+                android:backgroundTint="#DE8921"
+                android:padding="12dp"
+                android:layout_marginTop="12dp" />
+
+            <Button
+                android:id="@+id/btnSubmit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Submit"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#DE8921"
+                android:layout_marginTop="20dp" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>
